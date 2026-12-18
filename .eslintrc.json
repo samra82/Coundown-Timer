@@ -1,0 +1,17 @@
+  {
+    "extends": [
+      "next",
+      "eslint:recommended",
+      "plugin:@typescript-eslint/recommended"
+    ],
+    "parser": "@typescript-eslint/parser",
+    "plugins": ["@typescript-eslint"],
+    "env": {
+      "browser": true,
+      "es2021": true
+    },
+    "rules": {
+      "@typescript-eslint/no-empty-object-type": "off"
+    }
+  }
+  
